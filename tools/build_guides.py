@@ -116,6 +116,7 @@ def head(title, description, path, jsonld):
 {STYLE}
 {GUIDE_CSS}
 {ld}
+<script defer src="/_vercel/insights/script.js"></script>
 </head>'''
 
 
